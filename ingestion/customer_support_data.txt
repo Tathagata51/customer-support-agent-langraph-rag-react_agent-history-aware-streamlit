@@ -1,0 +1,352 @@
+# Customer Support Sample Data
+## TechNova Electronics Store
+
+---
+
+# PRODUCT MANUALS
+
+## SmartWatch Pro X1 User Manual
+
+### Quick Setup Guide
+1. **Unboxing**: Remove device, charging cable, and quick start guide
+2. **Initial Charge**: Charge for 2 hours before first use (LED turns green when full)
+3. **Power On**: Hold side button for 3 seconds
+4. **Pairing**: Download TechNova Connect app, enable Bluetooth, follow in-app pairing steps
+5. **Account Setup**: Create TechNova account or sign in to existing account
+
+### Key Features
+- **Heart Rate Monitoring**: Continuous 24/7 tracking with medical-grade accuracy
+- **GPS Tracking**: Built-in GPS for accurate distance and route tracking
+- **Water Resistance**: IPX8 rated - safe for swimming and showering
+- **Battery Life**: Up to 7 days normal use, 2 days with GPS active
+- **Sleep Tracking**: Advanced sleep stage monitoring with smart alarm
+- **Workout Modes**: 50+ exercise types including running, cycling, swimming, yoga
+
+### Technical Specifications
+- **Display**: 1.4" AMOLED, 454x454 resolution
+- **Processor**: Dual-core ARM Cortex-A53
+- **Memory**: 1GB RAM, 8GB storage
+- **Connectivity**: Bluetooth 5.2, Wi-Fi 802.11b/g/n, GPS, NFC
+- **Sensors**: Heart rate, accelerometer, gyroscope, barometer, ambient light
+- **Compatibility**: iOS 12+ or Android 8.0+
+
+### Troubleshooting
+- **Won't Turn On**: Charge for 30 minutes, try holding power button for 10 seconds
+- **Sync Issues**: Restart both watch and phone, re-pair via app
+- **Inaccurate Heart Rate**: Clean sensors, ensure snug fit, avoid cold temperatures
+- **Poor Battery Life**: Check background apps, reduce screen brightness, disable always-on display
+
+---
+
+## UltraBook Air 15 Laptop Manual
+
+### Setup Instructions
+1. **Unboxing**: Laptop, power adapter, documentation, cleaning cloth
+2. **First Boot**: Press power button (top-right corner), follow Windows 11 setup
+3. **Updates**: Connect to Wi-Fi, install Windows updates (may take 30-60 minutes)
+4. **TechNova Software**: Install TechNova Control Center from pre-installed shortcuts
+
+### Key Features
+- **Performance**: Intel Core i7-13700H processor, 16GB DDR5 RAM, 512GB NVMe SSD
+- **Display**: 15.6" 4K OLED touchscreen with 100% DCI-P3 color gamut
+- **Graphics**: Intel Iris Xe integrated graphics
+- **Battery**: Up to 12 hours mixed usage, fast charging (0-80% in 1 hour)
+- **Build**: Ultra-thin aluminum chassis, weighs only 2.8 lbs
+- **Connectivity**: 2x USB-C Thunderbolt 4, 1x USB-A 3.2, HDMI 2.1, 3.5mm audio
+
+### Performance Optimization
+- **Power Modes**: Balanced (default), Performance, Battery Saver
+- **Thermal Management**: Intelligent fan control, thermal throttling protection
+- **Storage**: SSD optimization tools in TechNova Control Center
+- **Memory**: Automatic memory compression, background app management
+
+### Common Issues & Solutions
+- **Slow Performance**: Check Task Manager for resource usage, restart if needed
+- **Overheating**: Ensure vents are clear, use on hard surfaces, check background processes
+- **Battery Drain**: Reduce screen brightness, close unused apps, use Battery Saver mode
+- **Wi-Fi Issues**: Update network drivers, reset network settings, check router compatibility
+
+---
+
+## SoundWave Bluetooth Headphones Manual
+
+### Setup & Pairing
+1. **Charging**: Use included USB-C cable, 2-hour full charge
+2. **Power On**: Hold power button for 3 seconds (blue LED indicates pairing mode)
+3. **Pairing**: Select "SoundWave-BT" from device Bluetooth settings
+4. **App Setup**: Download SoundWave app for custom EQ and noise cancellation settings
+
+### Features
+- **Active Noise Cancellation**: 3-level ANC with transparency mode
+- **Audio Quality**: 40mm drivers, Hi-Res Audio certified, 20Hz-40kHz frequency response
+- **Battery**: 30 hours with ANC off, 25 hours with ANC on, 5-minute charge = 2 hours playback
+- **Controls**: Touch controls on right ear cup, voice assistant support
+- **Comfort**: Memory foam ear cups, adjustable headband, foldable design
+
+### Controls Guide
+- **Play/Pause**: Single tap right ear cup
+- **Skip Track**: Double tap right ear cup
+- **Previous Track**: Triple tap right ear cup
+- **Volume**: Swipe up/down on right ear cup
+- **ANC Toggle**: Press and hold left ear cup for 2 seconds
+- **Voice Assistant**: Press and hold right ear cup for 2 seconds
+
+### Troubleshooting
+- **Connection Drops**: Reset Bluetooth cache, re-pair device
+- **Poor Sound Quality**: Check audio codec in app, clean ear cup contacts
+- **ANC Not Working**: Ensure proper fit, check ANC settings in app
+- **Won't Charge**: Try different cable, check charging port for debris
+
+---
+
+# FAQ DATABASE
+
+## General Questions
+
+### Q: What is your return policy?
+**A:** We offer a 30-day return window for most items. Items must be in original condition with all accessories. Some restrictions apply to software and personalized items. See our detailed return policy below.
+
+### Q: How long does shipping take?
+**A:** Standard shipping: 3-5 business days. Express shipping: 1-2 business days. Free shipping on orders over $75. International shipping: 7-14 business days.
+
+### Q: Do you offer technical support?
+**A:** Yes! Free technical support for all products for 1 year from purchase date. Contact us via chat, email, or phone. Premium support plans available for extended coverage.
+
+### Q: What payment methods do you accept?
+**A:** Credit cards (Visa, MasterCard, American Express), PayPal, Apple Pay, Google Pay, Buy Now Pay Later options (Klarna, Affirm), and TechNova store credit.
+
+### Q: Can I track my order?
+**A:** Absolutely! You'll receive a tracking number via email once your order ships. Track through our website, mobile app, or carrier's website.
+
+## Product-Specific Questions
+
+### SmartWatch Pro X1
+
+### Q: Is the SmartWatch Pro X1 waterproof?
+**A:** Yes, it has IPX8 water resistance rating. Safe for swimming, showering, and water sports up to 50 meters depth. Not recommended for scuba diving or high-pressure water activities.
+
+### Q: How accurate is the heart rate monitor?
+**A:** Medical-grade accuracy within ±2 BPM during rest and ±5 BPM during exercise. Uses optical PPG sensors with advanced algorithms. For best accuracy, wear snugly but comfortably.
+
+### Q: Can I use it without a smartphone?
+**A:** Limited functionality without phone. GPS, heart rate, step counting, and music storage work offline. Notifications, calls, and app syncing require smartphone connection.
+
+### Q: How often should I charge it?
+**A:** Battery lasts 5-7 days with typical use. Charge when battery drops below 20%. Charging takes 2 hours from 0-100%. Use only provided magnetic charger.
+
+### UltraBook Air 15
+
+### Q: Can I upgrade the RAM or storage?
+**A:** RAM is not user-upgradeable (soldered). Storage can be upgraded with compatible NVMe SSD. Upgrading may void warranty - contact support for authorized upgrade options.
+
+### Q: What's included in the warranty?
+**A:** 2-year limited warranty covers manufacturing defects, hardware failures. Accidental damage, liquid damage, and normal wear excluded. Extended warranty available at purchase.
+
+### Q: Does it support external monitors?
+**A:** Yes, supports up to two 4K monitors via USB-C Thunderbolt ports or one 8K monitor via HDMI 2.1. Displayport over USB-C also supported.
+
+### Q: How do I optimize battery life?
+**A:** Use Battery Saver mode, reduce screen brightness, close unnecessary apps, disable Wi-Fi/Bluetooth when not needed, use dark mode, limit background processes.
+
+### SoundWave Bluetooth Headphones
+
+### Q: How do I reset the headphones?
+**A:** Hold power and volume down buttons simultaneously for 10 seconds until LED flashes red and blue alternately. This clears all paired devices and resets to factory settings.
+
+### Q: Can I use them while charging?
+**A:** Yes, you can use them wired with included 3.5mm cable while charging. Bluetooth functionality is disabled during charging for safety.
+
+### Q: How effective is the noise cancellation?
+**A:** Reduces ambient noise by up to 30dB. Most effective against constant low-frequency sounds (airplane engines, air conditioning). Less effective against sudden, high-frequency sounds.
+
+### Q: Can I connect to multiple devices?
+**A:** Yes, supports dual-device connection. Can maintain connection to two devices simultaneously and switch audio source automatically.
+
+## Account & Order Questions
+
+### Q: How do I create an account?
+**A:** Visit our website or app, click "Sign Up," provide email and create password. Verify email address. Account gives you order tracking, warranty info, and exclusive deals.
+
+### Q: I forgot my password, how do I reset it?
+**A:** Click "Forgot Password" on login page, enter your email, check for reset link (may take 5-10 minutes), follow instructions to create new password.
+
+### Q: Can I modify my order after placing it?
+**A:** Orders can be modified within 1 hour of placement if not yet processed. Contact customer service immediately. After processing, modifications require cancellation and reorder.
+
+### Q: How do I cancel my order?
+**A:** Log into your account, go to "My Orders," select order, click "Cancel" if available. Orders in processing/shipped status cannot be cancelled online - contact support.
+
+## Technical Support
+
+### Q: How do I update firmware on my devices?
+**A:** Most TechNova devices auto-update when connected to Wi-Fi. Manual updates available through respective mobile apps or TechNova Control Center on PC.
+
+### Q: My device won't connect to Wi-Fi, what should I do?
+**A:** Check password accuracy, restart device and router, ensure 2.4GHz/5GHz compatibility, move closer to router, check for interference from other devices.
+
+### Q: How do I backup my device data?
+**A:** Use TechNova Cloud backup (free 5GB, paid plans available) or sync with manufacturer apps. Enable automatic backup in device settings for continuous protection.
+
+---
+
+# RETURN POLICIES
+
+## Standard Return Policy
+
+### Return Window
+- **Electronics**: 30 days from delivery date
+- **Accessories**: 30 days from delivery date
+- **Software**: 14 days from purchase (if opened, must be defective)
+- **Custom/Personalized Items**: Final sale, no returns unless defective
+
+### Return Conditions
+**Eligible for Return:**
+- Item in original condition with minimal wear
+- All original packaging, accessories, and documentation included
+- No damage beyond normal inspection
+- Return initiated within specified time frame
+- Proof of purchase (order confirmation or receipt)
+
+**Not Eligible for Return:**
+- Items damaged by misuse, neglect, or normal wear beyond inspection
+- Missing original packaging or accessories
+- Software with opened license (unless defective)
+- Items marked as "Final Sale"
+- Products modified or repaired by unauthorized parties
+
+### Return Process
+1. **Initiate Return**: Log into account, go to "My Orders," select "Return Item"
+2. **Reason Selection**: Choose return reason (defective, wrong item, not as described, changed mind)
+3. **Return Label**: Print prepaid return label (free for defective items, $8.99 fee for other reasons)
+4. **Package Item**: Use original packaging if available, secure all accessories
+5. **Ship Back**: Drop off at any UPS location or schedule pickup
+6. **Processing**: 3-5 business days after we receive the item
+
+### Refund Information
+- **Original Payment Method**: Refunds processed to original payment method within 5-7 business days
+- **Store Credit**: Optional instant store credit with 5% bonus value
+- **Shipping Costs**: Original shipping charges refunded only if item is defective or our error
+- **Return Shipping**: Free for defective items, $8.99 deducted from refund for other returns
+
+## Warranty Returns & Exchanges
+
+### Defective Item Exchanges
+- **Timeline**: Report defects within 1 year of purchase
+- **Process**: Contact support first for troubleshooting, replacement sent before return if verified defective
+- **Shipping**: Free expedited shipping for replacement, prepaid return label for defective item
+- **Refurbished Units**: May receive refurbished replacement of equal or better condition
+
+### Warranty Claims
+- **SmartWatch Pro X1**: 2-year limited warranty
+- **UltraBook Air 15**: 2-year limited warranty + 1-year accidental damage protection
+- **SoundWave Headphones**: 1-year limited warranty
+- **Accessories**: 90-day limited warranty
+
+### What's Covered
+- Manufacturing defects
+- Hardware failures under normal use
+- Battery degradation below 80% capacity within warranty period
+- Software issues that cannot be resolved through updates
+
+### What's Not Covered
+- Physical damage from drops, spills, or impacts
+- Damage from unauthorized repairs or modifications
+- Normal wear and tear (scratches, fading, etc.)
+- Damage from misuse or failure to follow manual instructions
+- Software issues caused by third-party applications
+
+## Special Circumstances
+
+### Holiday Return Policy (Nov 1 - Jan 31)
+- Extended return window: 60 days from purchase
+- Gift returns: Full refund without original receipt if purchased from TechNova
+- Gift exchanges: Can exchange for different model/color within same price range
+
+### Bulk/Corporate Orders
+- **B2B Returns**: 45-day return window for corporate accounts
+- **Volume Discounts**: Maintained even with partial returns
+- **Custom Configuration**: 15% restocking fee for returned custom configurations
+
+### International Returns
+- **Process**: Contact international support team for return authorization
+- **Shipping**: Customer responsible for return shipping costs and duties
+- **Duties/Taxes**: Not refunded for international returns
+- **Timeline**: 10-15 business days processing time
+
+### Digital Products & Software
+- **Downloadable Software**: 14-day return if software fails to install or function as advertised
+- **Mobile Apps**: Refunds processed through respective app stores (Apple App Store, Google Play)
+- **Subscriptions**: Cancel anytime, no refund for partial periods already used
+
+## Return Status Tracking
+
+### Return Processing Stages
+1. **Return Initiated**: Return request submitted, label generated
+2. **In Transit**: Item shipped back to our facility
+3. **Received**: Item arrived at our warehouse
+4. **Inspection**: Quality check and condition verification (1-2 business days)
+5. **Approved**: Return approved, refund processing initiated
+6. **Completed**: Refund issued to original payment method
+
+### Common Return Delays
+- **Peak Season**: Processing may take 7-10 business days during holidays
+- **Inspection Hold**: Additional time needed if item condition unclear
+- **Payment Issues**: Bank processing delays for refunds
+- **Missing Items**: Delayed processing if accessories or packaging missing
+
+## Return Tips for Customers
+
+### Packaging Best Practices
+- Use original box and packaging materials when possible
+- Wrap fragile items in bubble wrap or soft material
+- Include all cables, chargers, documentation, and accessories
+- Remove personal data from electronic devices before returning
+
+### Faster Processing
+- Include printed return authorization form
+- Use provided return label (don't create your own)
+- Choose "Return" reason accurately during initiation
+- Take photos of item condition before shipping
+
+### Cost Saving
+- Consider exchange instead of return (no return shipping fee)
+- Bundle multiple returns in one shipment when possible
+- Use store credit option for 5% bonus value
+- Check if issue can be resolved through support before returning
+
+---
+
+# SAMPLE SUPPORT SCENARIOS
+
+## Scenario 1: Complex Multi-Issue Case
+**Customer Issue**: "My SmartWatch Pro X1 won't sync with my iPhone, the heart rate seems way off, and I'm thinking about returning it. I bought it 3 weeks ago."
+
+**Required Knowledge**:
+- Troubleshooting sync issues (manual)
+- Heart rate accuracy information (manual + FAQ)
+- Return policy eligibility and process
+- Tools needed: Order lookup, troubleshooting guide, return initiation
+
+## Scenario 2: Warranty vs Return Decision
+**Customer Issue**: "My UltraBook Air 15 screen has dead pixels. I've had it for 6 months. Should I return it or use warranty?"
+
+**Required Knowledge**:
+- Warranty coverage for display issues
+- Return policy time limits
+- Warranty vs return process differences
+- Tools needed: Warranty checker, repair service scheduler
+
+## Scenario 3: Policy Clarification with Action
+**Customer Issue**: "I want to return my headphones but I lost the charging cable. Can I still return them? If yes, how much will be deducted?"
+
+**Required Knowledge**:
+- Return policy for missing accessories
+- Fee structure for incomplete returns
+- Alternative solutions (purchasing replacement accessories)
+- Tools needed: Return eligibility checker, fee calculator
+
+This sample data provides realistic scenarios for testing:
+- **RAG retrieval** across multiple document types
+- **Tool calling** for order management and issue resolution
+- **Complex reasoning** combining policy knowledge with customer-specific situations
+- **Multi-step processes** that require both information lookup and action execution
